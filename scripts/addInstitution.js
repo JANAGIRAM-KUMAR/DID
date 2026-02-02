@@ -1,8 +1,8 @@
 const hre = require("hardhat");
 
 async function main() {
-  const contractAddress = "0xa3f521443AED958651487e5777008763c57dcE30";
-  const institutionAddress = "0x13C191b705a5b3097562C883417932ffD8BBa8f9";
+  const contractAddress = process.env.CONTRACT_ADDRESS;
+  const institutionAddress = "0xCA55DcA7471c8BB56fcbf60fD0a21B4495377AA0";
 
   const Identity = await hre.ethers.getContractAt(
     "IdentityVerification",

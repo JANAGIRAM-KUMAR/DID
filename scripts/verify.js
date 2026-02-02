@@ -1,9 +1,8 @@
 const hre = require("hardhat");
 
-
 async function main() {
   const contractAddress =
-   "0xa3f521443AED958651487e5777008763c57dcE30";
+   "0xCA55DcA7471c8BB56fcbf60fD0a21B4495377AA0";
 
   const studentAddress =
    "0x9f30AB93048fe091699f2e488efFC161355D797D";
